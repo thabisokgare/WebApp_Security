@@ -1,0 +1,119 @@
+﻿@page
+@model UndertheHood2.Pages.HumanResourceModel
+@{
+}
+
+<div class="container mt-5 mb-5">
+
+    <!-- Page Header -->
+    <div class="text-center mb-5">
+        <h1 class="fw-bold display-5">Human Resources Dashboard</h1>
+        <p class="text-muted">Manage employees, track leave, and monitor performance from one central place.</p>
+    </div>
+
+    <!-- KPI Cards -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-3">
+            <div class="card-modern text-center p-4">
+                <h3 class="fw-bold">120</h3>
+                <p class="text-muted">Total Employees</p>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card-modern text-center p-4">
+                <h3 class="fw-bold">15</h3>
+                <p class="text-muted">On Leave Today</p>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card-modern text-center p-4">
+                <h3 class="fw-bold">8</h3>
+                <p class="text-muted">New Hires This Month</p>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card-modern text-center p-4">
+                <h3 class="fw-bold">3</h3>
+                <p class="text-muted">Pending Approvals</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Employee Table -->
+    <div class="card-modern p-4 mb-5">
+        <h4 class="fw-bold mb-3">Employee Directory</h4>
+        <div class="table-responsive">
+            <table class="table align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th>Name</th>
+                        <th>Department</th>
+                        <th>Role</th>
+                        <th>Status</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Jane Doe</td>
+                        <td>Finance</td>
+                        <td>Analyst</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                        <td><a href="#" class="btn btn-sm btn-outline-primary">View</a></td>
+                    </tr>
+                    <tr>
+                        <td>John Smith</td>
+                        <td>HR</td>
+                        <td>Recruiter</td>
+                        <td><span class="badge bg-warning text-dark">On Leave</span></td>
+                        <td><a href="#" class="btn btn-sm btn-outline-primary">View</a></td>
+                    </tr>
+                    <tr>
+                        <td>Mary Johnson</td>
+                        <td>IT</td>
+                        <td>Developer</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                        <td><a href="#" class="btn btn-sm btn-outline-primary">View</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Announcements + Leave Requests -->
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card-modern p-4 h-100">
+                <h4 class="fw-bold mb-3">Latest Announcements</h4>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">📢 Quarterly townhall scheduled for Sept 20</li>
+                    <li class="list-group-item">🎉 Welcome 5 new hires this week</li>
+                    <li class="list-group-item">📌 Submit performance reviews by Sept 15</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Leave Requests -->
+        <div class="col-md-6">
+            <div class="card-modern p-4 h-100">
+                <h4 class="fw-bold mb-3">Pending Leave Requests</h4>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        Jane Doe - 2 days
+                        <span>
+                            <button class="btn btn-sm btn-success">Approve</button>
+                            <button class="btn btn-sm btn-danger">Decline</button>
+                        </span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        John Smith - 5 days
+                        <span>
+                            <button class="btn btn-sm btn-success">Approve</button>
+                            <button class="btn btn-sm btn-danger">Decline</button>
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>

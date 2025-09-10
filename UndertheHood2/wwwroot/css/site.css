@@ -1,0 +1,185 @@
+/* ====== Base Styles ====== */
+html {
+    font-size: 14px;
+    scroll-behavior: smooth;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+body {
+    position: relative;
+    min-height: 100%;
+    margin-bottom: 60px;
+    font-family: 'Inter', 'Segoe UI', 'Roboto', sans-serif;
+    background-color: #f9fafb; /* gray-50 */
+    color: #1e293b; /* slate-800 */
+    line-height: 1.6;
+}
+
+/* ====== Typography ====== */
+h1, h4 {
+    color: #0f172a; /* slate-900 */
+}
+
+p, .text-muted {
+    color: #64748b; /* slate-500 */
+}
+
+/* ====== Buttons ====== */
+.btn {
+    transition: all 0.25s ease;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    padding: 0.45rem 1rem;
+}
+
+.btn-primary {
+    background-color: #2563eb; /* blue-600 */
+    border: none;
+    color: #fff;
+}
+
+    .btn-primary:hover {
+        background-color: #1d4ed8; /* blue-700 */
+        transform: translateY(-2px);
+        box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+    }
+
+.btn-outline-primary {
+    border: 1px solid #2563eb;
+    color: #2563eb;
+    background: transparent;
+}
+
+    .btn-outline-primary:hover {
+        background: #2563eb;
+        color: #fff;
+    }
+
+/* Success / Danger Buttons */
+.btn-success {
+    background: #22c55e; /* green-500 */
+    border: none;
+}
+
+    .btn-success:hover {
+        background: #16a34a; /* green-600 */
+    }
+
+.btn-danger {
+    background: #ef4444; /* red-500 */
+    border: none;
+}
+
+    .btn-danger:hover {
+        background: #dc2626; /* red-600 */
+    }
+
+/* ====== Forms & Inputs ====== */
+.form-control {
+    border-radius: 0.5rem;
+    border: 1px solid #e5e7eb;
+    transition: all 0.25s ease;
+    box-shadow: none;
+}
+
+    .form-control:focus {
+        border-color: #2563eb;
+        box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+        outline: none;
+    }
+
+.form-check-input:focus {
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+
+/* ====== Cards (Next.js style panels) ====== */
+.card, .card-modern {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .card:hover, .card-modern:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    }
+
+/* ====== Tables ====== */
+.table {
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+    .table thead {
+        background: #f1f5f9; /* gray-100 */
+        color: #334155; /* slate-700 */
+        font-weight: 600;
+    }
+
+.table-hover tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+/* ====== Navbar ====== */
+.navbar {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    transition: background 0.3s ease;
+}
+
+    .navbar .nav-link {
+        color: #334155;
+        font-weight: 500;
+        transition: color 0.2s ease;
+    }
+
+        .navbar .nav-link:hover {
+            color: #2563eb;
+        }
+
+/* ====== Footer ====== */
+footer {
+    background-color: #f1f3f5;
+    margin-top: 3rem; /* ensures space above */
+    padding: 1.5rem 0;
+    width: 100%;
+    text-align: center;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+/* ====== Animations ====== */
+.fade-in {
+    animation: fadeIn 0.4s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ====== Responsive Enhancements ====== */
+@media (max-width: 576px) {
+    body {
+        font-size: 13px;
+    }
+
+    .card, .card-modern {
+        margin-bottom: 1rem;
+    }
+}

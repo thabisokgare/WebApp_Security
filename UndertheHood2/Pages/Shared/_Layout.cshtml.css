@@ -1,0 +1,125 @@
+﻿/* ====== General Links ====== */
+a.navbar-brand {
+    white-space: normal;
+    text-align: center;
+    word-break: break-word;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #1e293b; /* slate-800 */
+    transition: color 0.3s ease;
+}
+
+    a.navbar-brand:hover {
+        color: #0f172a; /* slate-900 */
+    }
+
+a {
+    color: #2563eb; /* blue-600 */
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+    a:hover {
+        color: #1d4ed8; /* blue-700 */
+        text-decoration: underline;
+    }
+
+/* ====== Navbar ====== */
+.navbar {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb; /* gray-200 */
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+    .navbar .nav-link {
+        color: #334155 !important; /* slate-700 */
+        font-weight: 500;
+        margin-left: 1rem;
+        transition: color 0.2s ease, transform 0.15s ease;
+    }
+
+        .navbar .nav-link:hover {
+            color: #2563eb !important; /* blue-600 */
+            transform: translateY(-1px);
+        }
+
+/* ====== Buttons ====== */
+.btn-primary {
+    color: #fff;
+    background: #2563eb; /* blue-600 */
+    border: none;
+    border-radius: 0.75rem; /* more rounded */
+    padding: 0.5rem 1.25rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+    .btn-primary:hover {
+        background: #1d4ed8; /* blue-700 */
+        transform: translateY(-1px);
+        box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    }
+
+/* ====== Active Nav Pills ====== */
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+    color: #fff;
+    background: #2563eb; /* blue-600 */
+    border-radius: 0.5rem;
+    font-weight: 600;
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
+}
+
+/* ====== Cards / Box Shadows ====== */
+.box-shadow {
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+    border-radius: 0.75rem;
+    padding: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .box-shadow:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 16px rgba(0, 0, 0, .08);
+    }
+
+/* ====== Footer ====== */
+.footer {
+    background: #f9fafb; /* gray-50 */
+    border-top: 1px solid #e5e7eb;
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #64748b; /* slate-500 */
+}
+
+    .footer a {
+        color: #2563eb;
+        font-weight: 500;
+    }
+
+        .footer a:hover {
+            color: #1d4ed8;
+            text-decoration: underline;
+        }
+
+/* ====== Utility Animations ====== */
+.fade-in {
+    animation: fadeIn 0.4s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

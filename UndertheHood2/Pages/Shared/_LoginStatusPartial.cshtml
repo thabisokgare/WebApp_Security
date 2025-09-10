@@ -1,0 +1,25 @@
+﻿@if (User?.Identity?.IsAuthenticated ?? false)
+{
+    <div class="auth-box d-flex align-items-center px-3 py-2 rounded shadow-sm bg-light">
+        <span class="me-3 fw-semibold text-primary">
+            👋 Welcome, @User.Identity.Name
+        </span>
+
+        <form method="post" asp-page="/Account/Logout" class="m-0">
+            <button type="submit" class="btn btn-sm btn-outline-danger rounded-pill px-3">
+                Log out
+            </button>
+        </form>
+    </div>
+}
+else
+{
+    <div class="auth-box d-flex align-items-center px-3 py-2 rounded shadow-sm bg-light">
+        <a class="btn btn-sm btn-primary rounded-pill px-4 me-2" asp-area="Identity" asp-page="/Account/Login">
+            Log in
+        </a>
+        <a class="btn btn-sm btn-outline-secondary rounded-pill px-4" asp-area="Identity" asp-page="/Account/Register">
+            Register
+        </a>
+    </div>
+}

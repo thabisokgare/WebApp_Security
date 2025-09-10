@@ -1,0 +1,85 @@
+﻿@page
+@model UndertheHood2.Pages.HRManagerModel
+@{
+    ViewData["Title"] = "HR Manager Dashboard";
+}
+
+<div class="container py-4">
+    <h1 class="mb-3">HR Manager Dashboard</h1>
+    <p class="text-muted">
+        Welcome to the HR Manager section. Use this dashboard to manage employees, track probation periods,
+        and generate reports. The sections below will guide you to different HR tasks.
+    </p>
+
+    <hr />
+
+    <!-- Quick Actions -->
+    <h2 class="mt-4">Quick Actions</h2>
+    <div class="row g-3">
+        <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title">👥 Employee Management</h5>
+                    <p class="card-text">Add, update, or view employee details and manage their status.</p>
+                    <a asp-page="/Employees/List" class="btn btn-primary">View Employees</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title">⏳ Probation Tracking</h5>
+                    <p class="card-text">Check which employees are still on probation and who passed.</p>
+                    <a asp-page="/Reports/Probation" class="btn btn-warning">View Probation Report</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title">📊 Reports</h5>
+                    <p class="card-text">Generate HR reports such as headcount, turnover, and probation status.</p>
+                    <a asp-page="/Reports/Index" class="btn btn-success">View Reports</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr />
+
+    <!-- Recent Activity -->
+    <h2 class="mt-4">Recent Activity</h2>
+    <ul class="list-group mb-4">
+        <li class="list-group-item">✅ John Doe passed probation (90 days).</li>
+        <li class="list-group-item">✏️ Mary Smith’s contract updated.</li>
+        <li class="list-group-item">👋 New hire: Alex Johnson joined yesterday.</li>
+    </ul>
+
+@if (Model.WeatherForecastsItems is not null )
+{
+    <div class="row g-3">
+        @foreach (var item in Model.WeatherForecastsItems)
+        {
+            <div class="col-md-4">
+                <div class="card weather-card p-3 shadow-sm">
+                    <h5 class="card-title">Weather Forecast</h5>
+                    <p class="card-text">@item.Summary</p>
+                </div>
+            </div>
+        }
+    </div>
+}
+else
+{
+    <p class="text-muted">No weather forecasts available.</p>
+}
+
+    <!-- Announcements -->
+    <h2 class="mt-4">HR Announcements</h2>
+    <div class="alert alert-info">
+        📢 Upcoming HR policy update effective next month. Please review the updated employee handbook.
+    </div>
+</div>
+

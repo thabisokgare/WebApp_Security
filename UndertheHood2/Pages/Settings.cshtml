@@ -1,0 +1,53 @@
+﻿@page
+@model UndertheHood2.Pages.IndModel
+@{
+    ViewData["Title"] = "Settings";
+}
+
+<h1 class="mb-4">Settings</h1>
+
+<p class="text-muted">
+    Manage your account preferences and personalize your experience.
+    Use the sections below to update your information, security, and application options.
+</p>
+
+<hr />
+
+<h2>Profile</h2>
+<p>Update your personal information and contact details.</p>
+<form method="post">
+    <div class="form-group mb-3">
+        <label for="Name">Full Name</label>
+        <input type="text" class="form-control" id="Name" name="Name" value="John Doe" />
+    </div>
+    <div class="form-group mb-3">
+        <label for="Email">Email Address</label>
+        <input type="email" class="form-control" id="Email" name="Email" value="john.doe@example.com" />
+    </div>
+    <button type="submit" class="btn btn-primary">Save Changes</button>
+</form>
+
+<hr />
+
+<h2>Security</h2>
+<p>Manage your password and account security.</p>
+<ul>
+    <li><a href="/Account/ChangePassword">Change Password</a></li>
+    <li><a href="/Account/TwoFactor">Enable Two-Factor Authentication</a></li>
+</ul>
+
+<hr />
+
+<h2>Application Preferences</h2>
+<p>Choose how the application behaves for your account.</p>
+<form method="post">
+    <div class="form-check mb-2">
+        <input type="checkbox" class="form-check-input" id="darkMode" name="darkMode" />
+        <label class="form-check-label" for="darkMode">Enable Dark Mode</label>
+    </div>
+    <div class="form-check mb-2">
+        <input type="checkbox" class="form-check-input" id="notifications" name="notifications" checked />
+        <label class="form-check-label" for="notifications">Receive Email Notifications</label>
+    </div>
+    <button type="submit" class="btn btn-success">Update Preferences</button>
+</form>
